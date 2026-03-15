@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --background: 5 5 5;
+    --surface: 17 17 17;
+    --text: 226 232 240;
+    --accent: #6366f1;
+    --accent-rgb: 99 102 241;
+}
+
+body {
+    background-color: rgb(var(--background));
+    color: rgb(var(--text));
+}
